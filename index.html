@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Belo </title>
+    <style>
+       
+        body {
+            font-family: 'Comic Sans MS', cursive, sans-serif; 
+            background-color: hsl(120, 4%, 91%); 
+            background-image: url(/AMBA\.jpeg); 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .login-container {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 10px 10px 0px #000;
+            border: 3px solid #000;
+            width: 350px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #d32f2f;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .meme-img {
+            width: 150px;
+            border-radius: 50%;
+            border: 4px solid #fbc02d;
+            margin-bottom: 15px;
+        }
+
+      
+        .input-group {
+            position: relative;
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            padding-right: 40px; 
+            border: 2px solid #333;
+            border-radius: 5px;
+            box-sizing: border-box;
+            font-size: 16px;
+        }
+
+        .toggle-password {
+            position: absolute;
+            right: 10px;
+            top: 35px;
+            cursor: pointer;
+            user-select: none;
+            font-size: 20px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #4caf50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 18px;
+            cursor: pointer;
+            box-shadow: 0 4px #2e7d32;
+        }
+
+        button:active {
+            box-shadow: 0 0px #2e7d32;
+            transform: translateY(4px);
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="login-container">
+    <img src="AMBA.png" alt="Ambatukam Meme" class="meme-img">
+    
+    <h1>LOGIN BELO</h1>
+    <p><i>"AMBALOOOOO!"</i></p>
+
+    <form id="loginForm">
+        <div class="input-group">
+            <label>Username:</label>
+            <input type="text" placeholder="MASUKIN MATA BELOMU.." required>
+        </div>
+
+        <div class="input-group">
+            <label>Password:</label>
+            <input type="password" id="passwordField" placeholder="PASSWORD ORANG BELO..." required>
+            <span class="toggle-password" onclick="togglePassword()">👁️</span>
+        </div>
+
+        <button type="submit">JADI BELO SEKARANG!</button>
+    </form>
+</div>
+
+<script>
+    //  untuk Show/Hide BELOOOOOO
+    function togglePassword() {
+        const passwordField = document.getElementById('passwordField');
+        const toggleIcon = document.querySelector('.toggle-password');
+        
+        if (passwordField.type === 'password') {
+            passwordField.type = 'text';
+            toggleIcon.textContent = '🙈'; 
+            passwordField.type = 'password';
+            toggleIcon.textContent = '👁️'; 
+        }
+    }
+
+    // Login ANJING
+    document.getElementById('loginForm').onsubmit = function(e) {
+        e.preventDefault();
+        alert('AMBAAALOOOOO LU MASUK KE WILAYAH BELO.');
+    };
+</script>
+
+</body>
+</html>
